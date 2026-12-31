@@ -87,8 +87,8 @@ section+section{margin-top:52px}
 table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px 8px 9px 0;border-top:1px solid var(--line);font-size:15px}th{font-size:14px}
 #ghs{position:fixed;right:12px;bottom:12px;background:#1d1d1d;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px;max-width:calc(100vw - 24px)}#gate{margin-top:28px;max-width:1120px}#gate a{color:#fff}@media(max-width:1200px){#gate{margin-inline:16px}}
 .mine{border-left:3px solid var(--hot);padding-left:10px;margin-left:-13px}button.lk{background:none;color:var(--link);text-decoration:underline;font-weight:400;font-size:14px;padding:0 10px 0 0;min-height:32px}
-.mineform{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:4px 12px;margin-bottom:18px;padding:20px;background:var(--peach);border-radius:12px}.mineform h3,.mineform .wide{grid-column:1/-1}.mineform textarea{min-height:64px;margin-top:6px}#own_s{margin:4px 0 0}#own_s:empty{display:none}#own_ok{align-self:center;color:var(--hot)}.mineform .acts{margin-top:14px}@media(max-width:620px){.mineform{grid-template-columns:1fr 1fr}.mineform label:nth-of-type(4){grid-column:1/-1}}
-.mini{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:16px;align-items:center;margin-top:8px}.mini .count{margin:0}svg{display:block;width:100%;height:auto}
+.mineform{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:4px 12px;margin-bottom:18px;padding:20px;background:var(--peach);border-radius:12px}.mineform h3,.mineform .wide{grid-column:1/-1}.mineform textarea{min-height:64px;margin-top:6px}#own_s{margin:4px 0 0}#own_s:empty{display:none}#own_ok{align-self:center;color:var(--hot)}.mineform .acts{margin-top:14px}@media(max-width:620px){.mineform{grid-template-columns:1fr 1fr}.mineform:not(.blk) label:nth-of-type(4){grid-column:1/-1}}
+.mineform.inrow{margin:8px 0;scroll-margin:20px}.row .warn{color:#ffb4a2}.row.rest{align-items:center}.row.rest button.lk{min-height:28px;padding:0}.cut{border-top:1px solid var(--line);padding-top:14px;color:var(--soft);font-size:15px}.mini{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:16px;align-items:center;margin-top:8px}.mini .count{margin:0}svg{display:block;width:100%;height:auto}
 .fc{align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.big{font-size:clamp(84px,15vw,168px);font-weight:800;line-height:1;letter-spacing:-.05em;margin-top:10px}.step{display:flex;gap:6px}.step button{padding:0;flex:0 0 44px}.step input{min-width:0;flex:1;max-width:96px;text-align:center;padding-inline:4px;appearance:textfield;-moz-appearance:textfield}.step input::-webkit-inner-spin-button{display:none}.fs .step{margin-top:6px}.mini .step{margin-top:8px}.fs{display:grid;grid-template-columns:minmax(0,1fr) 184px;gap:12px;max-width:480px}
 .grow svg{max-height:70vh}.grow p{text-align:center;max-width:none;font-weight:700}.garden{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:18px;align-items:end}figure{margin:0;text-align:center}figure div{margin:auto}figcaption{font-size:14px;line-height:1.35}
 @media(max-width:620px){.fc{grid-template-columns:minmax(0,1fr)}.fs{grid-template-columns:minmax(0,1fr)}.fc .grow{order:-1;max-width:300px;margin:auto;width:100%}}
@@ -104,7 +104,7 @@ ul{margin:8px 0 0;padding-left:20px}
 @media(max-width:860px){.two,.phase{grid-template-columns:minmax(0,1fr)}.form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .edh{display:none}.ed{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px;align-items:end}.ed label span{display:block;font-size:14px}.ed>:nth-child(2){grid-area:1/1/auto/3}.ed>:nth-child(7){grid-area:1/3}.ed>:nth-child(3),.ed>:nth-child(5){grid-column:2/4}}
 @media(max-width:620px){.hero{grid-template-columns:minmax(0,1fr)}.goal{grid-template-columns:32px minmax(0,1fr)}.goal>:nth-child(3){grid-column:2}.dd{grid-template-columns:minmax(0,1fr)}
-.row{grid-template-columns:64px 30px minmax(0,1fr);gap:4px 10px}.row>time{font-size:15px}.row .pt{grid-column:3;padding:0}
+.row{grid-template-columns:64px 30px minmax(0,1fr);gap:4px 10px}.row>time{font-size:15px}.row .pt{grid-column:3;padding:0}.row.rest{grid-template-columns:64px 30px minmax(0,1fr) auto}
 .bar{grid-template-columns:minmax(0,1fr) 72px;gap:4px 12px}.bar .t{grid-column:1/-1;grid-row:2}.bar.sk{grid-template-columns:minmax(0,1fr) 110px}
 .stage{grid-template-columns:minmax(0,1fr)}.paper{grid-template-columns:minmax(0,1fr) auto}.paper h3{grid-column:1/-1}.form{grid-template-columns:minmax(0,1fr)}
 .shop{grid-template-columns:minmax(0,1fr) 110px;padding-block:12px}.shop>:first-child{grid-column:1/-1}.days{gap:4px}}
@@ -198,7 +198,8 @@ const RD=[[6,['Paper 1, first pass|Write its problem, claim and best figure in 5
 [30,['One new paper|Read it in full|sem','Notes and one idea|One page, plus one idea from it|conn','A second paper|Read it in full|sem','Try the idea|Test it on a tiny example|mlflow','Decide|Keep it, change it or drop it, with the reason|schol']]];
 const tk=x=>{const[t,d,r]=x.split?x.split('|'):x;return{t:cur1(t),d,r}},cur1=t=>(t[0]||'').toUpperCase()+t.slice(1);
 /* what to study (t), what to do (d) and from where (r) for one block on one day */
-const task=(k,b)=>{const w=weekOf(k),i=pos(k),q=kind(k),d=DAYS[w];if(b.a=='life'||k>END)return{t:b.n};
+const task=(k,b)=>{const x=task0(k,b);return b.n2==null&&b.d2==null?x:{t:b.n2??x.t,d:b.d2??x.d,r:b.n2==null?x.r:''}};
+const task0=(k,b)=>{const w=weekOf(k),i=pos(k),q=kind(k),d=DAYS[w];if(b.a=='life'||k>END)return{t:b.n};
 if(b.a=='dsa'){const l=DL[k]||[];return{t:l.length?(byT(l).includes(', ')?byT(l):SHEET[l[0].t][0]+': '+l.length+' to do'):k<today?'No problems logged':q=='sun'?'Redo 3 problems without notes':'Sheet finished: solve 2 unseen problems in 45 minutes'}}
 if(!w)return b.a=='res'?q=='sat'?tk('Collect 5 papers on your questions|Save title, link and one line on each|schol'):tk('Your research area|Write it in one line, then three questions you care about|schol'):tk(d[b.a][0]);
 if(q=='sun')return b.a=='res'?tk('One paper for curiosity|No notes needed|sem'):{t:b.n};
@@ -253,7 +254,7 @@ const level=k=>{const l=cfg().lvl;if(l>=0&&l!==''&&l!=null)return+l;const w=week
 const grow=(b,l)=>Math.round((b.s+(b.m-b.s)*l/4)/5)*5;
 const planFor=k=>plans()[kind(k)].map(b=>{const{s,...x}=b;x.m=grow({s:s??b.m,m:b.m},level(k));return x});
 /* the person's own tasks: one document each, own-<id> {d first day, t time or '', n text, m minutes, r '' | 'day' | 'week', done {date:true}, end last day} */
-const NEW=()=>({id:'',n:'',t:'',m:'30',r:''});let of=NEW(),quick='',added='';
+const NEW=()=>({id:'',k:'',d:'',e:'',n:'',t:'',m:'30',r:''});let of=NEW(),quick='',added='';
 const owns=()=>Object.keys(S).filter(i=>i.startsWith('own-')).map(i=>({id:i,...S[i]}));
 const ownOn=k=>owns().filter(o=>{if(o.r)return k>=o.d&&(!o.end||k<=o.end)&&(o.r=='day'||gap(o.d,k)%7==0);const f=Object.keys(o.done||{})[0];return k==o.d||k==f||(!f&&k==today&&o.d<today)});
 const ownDone=k=>owns().filter(o=>o.done?.[k]).length;
@@ -261,7 +262,7 @@ let BL=[],CG=new Set;
 /* DSA: spread what is left over the days left, weighted by that day's DSA minutes and each problem's difficulty.
    Unsolved problems simply come first the next day. The pace never rises above 1.4 times the original. */
 function sched(){DL={};const dn=sv(),fin0=mode()=='busy'?END:add(W1,174),fin=today>fin0?add(today,27):fin0,mem={};
-  const wt=k=>{const q=kind(k),z=q+level(k)+(k<W1);return mem[z]??=q=='sun'?(k<W1?20:0):planFor(k).reduce((a,b)=>a+(b.a=='dsa'&&b.p>0?+b.m:0),0)};
+  const wt=k=>{if(k>=today&&day(k).ed)return plan(k).reduce((a,b)=>a+(b.a=='dsa'&&b.p>0&&b.n2==null?+b.m:0),0);const q=kind(k),z=q+level(k)+(k<W1);return mem[z]??=q=='sun'?(k<W1?20:0):planFor(k).reduce((a,b)=>a+(b.a=='dsa'&&b.p>0?+b.m:0),0)};
   for(const x of IT)if(dn[x.id]&&dn[x.id]!='x'&&dn[x.id]<today)(DL[dn[x.id]]??=[]).push(x);
   const now=x=>dn[x.id]&&dn[x.id]!='x'&&dn[x.id]>=today,seq=IT.filter(x=>!dn[x.id]||now(x)),sum=(a,b)=>{let t=0;for(let k=a;k<=b;k=add(k,1))t+=wt(k);return t};
   const base=IT.reduce((a,x)=>a+x.c,0)/Math.max(1,sum(START,fin0)),rate=Math.min(base*1.4,seq.reduce((a,x)=>a+x.c,0)/Math.max(1,sum(today,fin)));
@@ -273,7 +274,14 @@ function cal(){W1=fs()?'2027-01-03':'2027-01-04';END=add(W1,NW*7-1);ALL=gap(STAR
   const ds=past();CG=new Set;for(const k of ds)for(const i in day(k).caught||{})CG.add(i);
   BL=[];if(ds[0])for(let k=ds[0];k<today;k=add(k,1))if(kind(k)!='sun')for(const b of plan(k)){const i=k+'_'+b.id;if(b.p>0&&b.a!='life'&&b.a!='dsa'&&!day(k).done?.[b.id]&&!CG.has(i))BL.push([i,k,b])}}
 const bonus=d=>3*Object.values(d.caught||{}).filter(x=>x==1).length;
-const day=k=>S['day-'+k]||{},plan=k=>day(k).plan||planFor(k);
+const day=k=>S['day-'+k]||{},plan0=k=>day(k).plan||planFor(k);
+/* day.ed holds the person's changes for that one day: {blockId:{t,m,n,d,off}}. The routine itself stays as it is */
+const plan=k=>{const e=day(k).ed;if(!e||!Object.keys(e).length)return plan0(k);return plan0(k).filter(b=>!e[b.id]?.off).map(b=>{const x=e[b.id];return x?{...b,t:x.t??b.t,m:x.m??b.m,n2:x.n,d2:x.d,ed:1}:b}).sort((a,b)=>a.t<b.t?-1:a.t>b.t?1:0)};
+const cut=k=>plan0(k).filter(b=>day(k).ed?.[b.id]?.off);
+const mn0=t=>{const[h,m]=t.split(':');return h*60+ +m};
+/* on a day the person has changed: which task is still running when this one starts */
+const clash=(k,b)=>{if(!day(k).ed)return'';const s=mn0(b.t),x=plan(k).find(o=>o.id!=b.id&&o.t<=b.t&&(o.t<b.t||o.id<b.id)&&mn0(o.t)+ +o.m>s);return x?`<p class="warn">Starts before "${esc(task(k,x).t)}" ends at ${h12(hm(mn0(x.t)+ +x.m))}</p>`:''};
+const hm=m=>String(Math.floor(m/60)%24).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
 const score=k=>{const d=day(k),dn=d.done||{};let g=0,m=0;for(const b of plan(k))if(b.p>0){m+=b.p;if(dn[b.id])g+=b.p}for(const h of HAB){m+=4;if(dn[h[0]])g+=4}return m?Math.min(100,Math.round(g/m*100)+bonus(d)+3*ownDone(k)):0};
 const tier=s=>TIERS.find(t=>s>=t[0]),kept=k=>score(k)>=50||day(k).min;
 const setDay=(k,f,ms)=>{const d=copy(day(k));if(!d.plan)d.plan=copy(planFor(k));d.done??={};f(d);put('day-'+k,d,ms)};
@@ -291,19 +299,23 @@ const dis=()=>lock()?'disabled':'';
 const hrs=m=>m>=60?Math.floor(m/60)+' h'+(m%60?' '+m%60+' min':''):m+' min';
 const title=(h,p)=>`<div class="hero"><div><h1>${h}</h1><p>${p}</p></div></div>`;
 
-const ownRow=(o,k,no)=>{const ok=!!o.done?.[k],late=!o.r&&o.d<k;return`<div class="row mine ${ok?'done':''}" ${o.t?`data-t="${esc(o.t)}" data-m="${+o.m||30}"`:''}><time>${h12(o.t)||'Any'}</time><input type="checkbox" id="${esc(o.id)}" data-a="own" data-i="${esc(o.id)}" ${ok?'checked':''} ${no}><div><label for="${esc(o.id)}"><b>${esc(o.n)}</b></label><p>My plan${o.r=='day'?' · every day':o.r=='week'?' · every '+fmt(o.d,{weekday:'long'}):''}${late?' · moved from '+fmt(o.d,{weekday:'short',day:'numeric',month:'short'}):''}</p>${k>=today?`<p><button class="lk" data-a="owned" data-i="${esc(o.id)}" ${dis()}>Edit</button> <button class="lk" data-a="ownrm" data-i="${esc(o.id)}" ${dis()}>${o.r?'Stop repeating':'Remove'}</button></p>`:''}</div><span class="pt">${+o.m?hrs(+o.m)+' · ':''}3 pts</span></div>`};
+const ownRow=(o,k,no)=>{if(editing(k,o.id))return ownForm(k);const ok=!!o.done?.[k],late=!o.r&&o.d<k;return`<div class="row mine ${ok?'done':''}" ${o.t?`data-t="${esc(o.t)}" data-m="${+o.m||30}"`:''}><time>${h12(o.t)||'Any'}</time><input type="checkbox" id="${esc(o.id)}" data-a="own" data-i="${esc(o.id)}" ${ok?'checked':''} ${no}><div><label for="${esc(o.id)}"><b>${esc(o.n)}</b></label><p>My plan${o.r=='day'?' · every day':o.r=='week'?' · every '+fmt(o.d,{weekday:'long'}):''}${late?' · moved from '+fmt(o.d,{weekday:'short',day:'numeric',month:'short'}):''}</p>${k>=today?`<p><button class="lk" id="e-${esc(o.id)}" data-a="owned" data-i="${esc(o.id)}" ${dis()}>Edit</button> <button class="lk" data-a="ownrm" data-i="${esc(o.id)}" ${dis()}>${o.r?'Stop repeating':'Remove'}</button></p>`:''}</div><span class="pt">${+o.m?hrs(+o.m)+' · ':''}3 pts</span></div>`};
 const lines=()=>quick.split('\n').map(l=>parseTask(l)).filter(Boolean).slice(0,30);
-const seen=k=>lines().map(x=>`<li><b>${x.t||'Any time'}</b> ${esc(x.n)}${x.m!=30?', '+hrs(x.m):''}${x.r?x.r=='day'?', every day':', every week':''}${x.next&&add(today,1)!=k?', tomorrow':''}</li>`).join('');
+const seen=k=>lines().map(x=>`<li><b>${h12(x.t)||'Any time'}</b> ${esc(x.n)}${x.m!=30?', '+hrs(x.m):''}${x.r?x.r=='day'?', every day':', every week':''}${x.next&&add(today,1)!=k?', tomorrow':''}</li>`).join('');
 const quickBox=k=>`<form id="qf" class="mineform"><h3><label for="own_x">${k==today?'Add my own plan for today':k==add(today,1)?'My own plan for tomorrow':'My own plan for '+fmt(k,{weekday:'long',day:'numeric',month:'long'})}</label></h3>
   <textarea id="own_x" class="wide" rows="2" aria-describedby="own_h" placeholder="rat 8 tay English practice 30 min" ${dis()}>${esc(quick)}</textarea>
   <p id="own_h" class="soft sm wide">Write and press Enter. For several tasks, paste one per line. Add a time, minutes or "protidin" if you like.</p>
   <ul id="own_s" class="wide sm" aria-live="polite">${seen(k)}</ul>
   <div class="acts wide"><button id="own_a" ${dis()}>Add</button>${undo?.[0].startsWith('own-')?'<button type="button" class="q" id="undo2" data-a="undo">Undo remove</button>':''}<span id="own_ok" role="status">${esc(added)}</span></div></form>`;
-const ownForm=k=>`<form id="of" class="mineform"><h3>Edit my task</h3>
+const dayOpt=(k,v)=>{const l=Array.from({length:28},(_,i)=>add(today,i));if(!l.includes(v))l.push(v);return l.sort().map(x=>`<option value="${x}" ${x==v?'selected':''}>${x==today?'Today, ':x==add(today,1)?'Tomorrow, ':''}${fmt(x,{weekday:'short',day:'numeric',month:'short'})}</option>`).join('')};
+const editing=(k,i)=>of.id==i&&of.k==k&&k>=today;
+const ownForm=k=>{const own=of.id.startsWith('own-');return`<form id="of" class="mineform inrow ${own?'':'blk'}"><h3>${own?'Edit my task':'Edit for this day'}</h3>
   <label class="f wide">What will you do?<input id="own_n" data-w="n" required maxlength="200" value="${esc(of.n)}" ${dis()}></label>
-  <label class="f">Time (optional)<select id="own_t" data-w="t" ${dis()}><option value="">Any time</option>${times(of.t)}</select></label><label class="f">Minutes<input type="number" min="0" max="600" id="own_m" data-w="m" value="${esc(of.m)}" ${dis()}></label>
-  <label class="f">Repeat<select id="own_r" data-w="r" ${dis()}>${[['','Only this day'],['day','Every day'],['week','Every '+fmt(k,{weekday:'long'})]].map(x=>`<option value="${x[0]}" ${x[0]==of.r?'selected':''}>${x[1]}</option>`).join('')}</select></label>
-  <div class="acts wide"><button id="own_b" ${dis()}>Save changes</button><button type="button" class="q" data-a="ownx">Cancel</button></div></form>`;
+  ${own||of.life?'':`<label class="f wide">Details<textarea id="own_e" data-w="e" rows="2" maxlength="500" ${dis()}>${esc(of.e)}</textarea></label>`}
+  <label class="f">${own?'Time (optional)':'Start time'}<select id="own_t" data-w="t" ${dis()}>${own?'<option value="">Any time</option>':''}${times(of.t)}</select></label><label class="f">Minutes<input type="number" min="0" max="600" id="own_m" data-w="m" value="${esc(of.m)}" ${dis()}></label>
+  ${own?`<label class="f">Repeat<select id="own_r" data-w="r" ${dis()}>${[['','Only one day'],['day','Every day'],['week','Every week']].map(x=>`<option value="${x[0]}" ${x[0]==of.r?'selected':''}>${x[1]}</option>`).join('')}</select></label>${S[of.id]?.r?'':`<label class="f">Day<select id="own_d" data-w="d" ${dis()}>${dayOpt(k,of.d)}</select></label>`}`:''}
+  <div class="acts wide"><button id="own_b" ${dis()}>Save changes</button><button type="button" class="q" data-a="ownx">Cancel</button>${own?'':`${day(k).ed?.[of.id]?'<button type="button" class="q" id="own_z" data-a="edz">Undo my changes</button>':''}<button type="button" class="q" id="own_c" data-a="edoff" data-i="${esc(of.id)}">Remove from this day</button>`}</div></form>`};
+const edBtns=(k,b)=>k>=today?`<button class="lk" id="e-${esc(b.id)}" data-a="edb" data-i="${esc(b.id)}" aria-label="Edit ${esc(task(k,b).t)}" ${dis()}>Edit</button>`:'';
 const timerBtns=()=>T.ask?`<p style="margin:10px 0"><b>Stop now? This tree will not be saved.</b></p><div class="acts"><button class="hot" id="tno" data-a="tno">Keep growing</button><button class="q" id="trs" data-a="trs">Stop</button></div>`:`<div class="acts" style="margin:12px 0"><button class="hot" id="tgo" data-a="tgo">${T.end?'Pause':T.left?'Continue':T.brk?'Start break':'Start focus'}</button>${T.brk?'<button class="q" id="trs" data-a="trs">Skip break</button>':busyT()?'<button class="q" id="trs" data-a="trs">Stop</button>':''}</div>`;
 const minBox=()=>{const o=T.brk?'disabled':'';return`<div class="step"><button class="q" id="tm-" data-a="tmin" data-n="-5" aria-label="5 minutes less" ${o}>−5</button><input type="number" inputmode="numeric" min="1" max="240" id="tm" aria-label="Focus minutes" value="${goalMin()}" ${o}><button class="q" id="tm+" data-a="tmin" data-n="5" aria-label="5 minutes more" ${o}>+5</button></div>`};
 const V={
@@ -334,12 +346,13 @@ today(){
   <div class="tl"><span style="left:50%">Bronze</span><span style="left:70%">Silver</span><span style="left:90%">Gold</span></div>
   <p>${next?(next[0]-s)+' more points for '+next[1]:'Gold reached. Enjoy it.'} · Streak: ${streak()} ${streak()==1?'day':'days'}</p></div></div>`;
   const tr=cfg().treats||DEF.treats;
-  return[hero,`<div class="two"><section><div class="head"><h2>${fut?'Targets for this day':'Today\'s targets'}</h2><a href="#routine">Change times</a></div>
-  <p class="soft" style="margin-bottom:12px"><b>${hrs(mins)}</b> of study at focus level ${lv+1} of 5.${yd?' Your note from last night: start with '+esc(yd)+'.':''}</p>
-  ${k>=today?of.id?ownForm(k):quickBox(k):''}
+  return[hero,`<div class="two"><section><div class="head"><h2>${fut?'Targets for this day':'Today\'s targets'}</h2><a href="#routine">Change every day's routine</a></div>
+  <p class="soft" style="margin-bottom:12px"><b>${hrs(mins)}</b> of study at focus level ${lv+1} of 5.${yd?' Your note from last night: start with '+esc(yd)+'.':''}${k>=today?' Tap Edit on any task to change it for this day only.':''}</p>
+  ${k>=today?quickBox(k):''}
   ${cl.length?`<div class="panel" style="margin-bottom:18px"><h3>Carried over: ${k==today?BL.length:0} left</h3><p class="sm">Each one you finish adds 3 points. Do up to three, then start today's list.</p>${cl.slice(0,cg.length+3).map(cr).join('')}${cl.length>cg.length+3?`<details id="more"><summary>${cl.length-cg.length-3} more waiting</summary>${cl.slice(cg.length+3).map(cr).join('')}</details>`:''}</div>`:''}
-  ${[...plan(k).map(b=>[b.t,b.p>0?`<div class="row ${d.done?.[b.id]?'done':''}" data-t="${esc(b.t)}" data-m="${+b.m}"><time>${h12(b.t)}</time><input type="checkbox" id="b-${esc(b.id)}" data-a="tick" data-i="${esc(b.id)}" ${d.done?.[b.id]?'checked':''} ${no}><div>${(x=>`<label for="b-${esc(b.id)}"><b>${esc(x.t)}</b></label>${x.d?`<p class="do">${esc(x.d)}</p>`:''}${b.a=='dsa'?(DL[k]?.length?DL[k].map(y=>prob(y,k==today&&!lock()?'':'disabled')).join(''):k>=today&&redo(k).length?redo(k).map(y=>`<p class="sm">${esc(y.n)}: ${links(y)}</p>`).join(''):''):''}${b.a!='life'?`<p>${b.a=='dsa'?'DSA':src(x.r)||esc(b.n)}${x.r?' · '+AREA[b.a]:''}${b.m>=FOC[lv][0]?' · '+Math.max(1,Math.round(b.m/(FOC[lv][0]+FOC[lv][1])))+' × '+FOC[lv][0]+' min focus':''}</p>`:''}`)(task(k,b))}</div><span class="pt">${b.m?hrs(+b.m)+' · ':''}${+b.p} pts</span></div>`
-  :`<div class="row rest" data-t="${esc(b.t)}" data-m="${+b.m}"><time>${h12(b.t)}</time><span></span><span>${esc(b.n)}</span></div>`]),...ownOn(k).map(o=>[o.t||'99',ownRow(o,k,no)])].sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0).map(x=>x[1]).join('')}
+  ${[...plan(k).map(b=>[b.t,editing(k,b.id)?ownForm(k):b.p>0?`<div class="row ${d.done?.[b.id]?'done':''}" data-t="${esc(b.t)}" data-m="${+b.m}"><time>${h12(b.t)}</time><input type="checkbox" id="b-${esc(b.id)}" data-a="tick" data-i="${esc(b.id)}" ${d.done?.[b.id]?'checked':''} ${no}><div>${(x=>`<label for="b-${esc(b.id)}"><b>${esc(x.t)}</b></label>${x.d?`<p class="do">${esc(x.d)}</p>`:''}${b.a=='dsa'&&b.n2==null?(DL[k]?.length?DL[k].map(y=>prob(y,k==today&&!lock()?'':'disabled')).join(''):k>=today&&redo(k).length?redo(k).map(y=>`<p class="sm">${esc(y.n)}: ${links(y)}</p>`).join(''):''):''}${b.a!='life'?`<p>${b.a=='dsa'?'DSA':src(x.r)||esc(b.n)}${x.r?' · '+AREA[b.a]:''}${b.m>=FOC[lv][0]?' · '+Math.max(1,Math.round(b.m/(FOC[lv][0]+FOC[lv][1])))+' × '+FOC[lv][0]+' min focus':''}${b.ed?' · edited':''}</p>`:''}${clash(k,b)}${k>=today?`<p>${edBtns(k,b)} <button class="lk" data-a="edoff" data-i="${esc(b.id)}" aria-label="Remove ${esc(x.t)}" ${dis()}>Remove</button></p>`:''}`)(task(k,b))}</div><span class="pt">${b.m?hrs(+b.m)+' · ':''}${+b.p} pts</span></div>`
+  :`<div class="row rest" data-t="${esc(b.t)}" data-m="${+b.m}"><time>${h12(b.t)}</time><span></span><div>${esc(task(k,b).t)}${clash(k,b)}</div>${edBtns(k,b)}</div>`]),...ownOn(k).map(o=>[o.t||'99',ownRow(o,k,no)])].sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0).map(x=>x[1]).join('')}
+  ${k>=today&&cut(k).length?`<div class="cut"><b>Removed from this day</b>${cut(k).map(b=>`<p>${esc(task0(k,b).t)} <button class="lk" data-a="edback" data-i="${esc(b.id)}" aria-label="Put back ${esc(task0(k,b).t)}" ${dis()}>Put back</button></p>`).join('')}</div>`:''}
 </section>
   <div class="stack2"><div class="panel"><h2>${t?t[1]+' reward unlocked':'Tonight\'s reward'}</h2>
   <p>${t?esc(tr[t[1]]):'Reach 50 for Bronze: '+esc(tr.Bronze)+'.'}</p>${t?`<p class="sm">Worth ${t[2]} ${t[2]>1?'stars':'star'} towards a bigger reward.</p><button class="hot" id="treat" data-a="treat" ${no}>${d.treat==t[1]?'Enjoyed it. Undo':'I took my reward'}</button>`:''}</div>
@@ -446,11 +459,21 @@ const tickT=()=>{
   if(!T.end)return;const c=clock();if($('clock'))$('clock').textContent=c;document.title=c+(T.brk?' break':' focus');
   const t=$('tree');if(t&&!T.brk){const g=Math.round(grown()*400)/400;if(t.dataset.g!=g){t.dataset.g=g;t.innerHTML=growTree(g,T.seed);t.setAttribute('aria-label','Tree, '+Math.round(g*100)+'% grown');if($('pct'))$('pct').textContent=Math.round(g*100)+'% grown'}}};
 const TITLE=document.title;setInterval(tickT,500);addEventListener('visibilitychange',()=>{if(!document.hidden){tickT();if(T.end&&!T.brk)awake(true)}});
-const replan=()=>{cal();for(const id of Object.keys(S))if(id.startsWith('day-')&&id.slice(4)>=today){const k=id.slice(4);setDay(k,d=>d.plan=copy(planFor(k)))}};
+const replan=()=>{of=NEW();cal();for(const id of Object.keys(S))if(id.startsWith('day-')&&id.slice(4)>=today){const k=id.slice(4);setDay(k,d=>d.plan=copy(planFor(k)))}};
+const toForm=()=>setTimeout(()=>{$('of')?.scrollIntoView({block:'nearest'});$('own_n')?.focus({preventScroll:true})},0),back=i=>setTimeout(()=>$('e-'+i)?.focus({preventScroll:true}),0);
+function saveBlock(){const i=of.id,b=plan0(sel).find(q=>q.id==i),o=task(sel,plan(sel).find(q=>q.id==i)||b),y=task0(sel,b),n=of.n.trim(),e=of.e.trim(),m=Math.min(600,Math.max(0,Math.floor(+of.m)||0)),old=day(sel).ed?.[i]||{},x={};
+  if(of.t!=b.t)x.t=of.t;if(m!=b.m)x.m=m;
+  if(n!=y.t&&(n!=of.was.n||old.n!=null))x.n=n;/* an untouched title stays live, so the DSA count keeps updating */
+  if(!of.life&&(x.n!=null?e||y.d:e!=(y.d||'')))x.d=e;
+  setDay(sel,d=>{d.ed??={};if(Object.keys(x).length)d.ed[i]=x;else delete d.ed[i];if(!Object.keys(d.ed).length)delete d.ed});cal()}
 const A={
 plant(){sel=add(today,1);setTimeout(()=>{$('qf')?.scrollIntoView({block:'center'});$('own_x')?.focus({preventScroll:true})},0)},
 own(b){const o=copy(S[b.dataset.i]);o.done??={};b.checked?o.done[sel]=true:delete o.done[sel];put(b.dataset.i,o);if(!S['day-'+sel])setDay(sel,()=>{})},
-owned(b){const o=S[b.dataset.i];of={id:b.dataset.i,n:o.n,t:o.t,m:String(o.m),r:o.r};setTimeout(()=>{$('of')?.scrollIntoView({block:'center'});$('own_n')?.focus({preventScroll:true})},0)},ownx(){of=NEW()},
+owned(b){const o=S[b.dataset.i];of={id:b.dataset.i,k:sel,d:o.r?o.d:sel,n:o.n,t:o.t,m:String(o.m),r:o.r};toForm()},ownx(){back(of.id);of=NEW()},
+edb(b){const i=b.dataset.i,x=plan(sel).find(q=>q.id==i),y=task(sel,x);of={id:i,k:sel,life:x.a=='life',n:y.t,e:y.d||'',t:x.t,m:String(x.m),r:''};of.was={n:of.n,e:of.e};toForm()},
+edz(){const i=of.id;setDay(sel,d=>{delete d.ed[i];if(!Object.keys(d.ed).length)delete d.ed});of=NEW();cal();back(i)},
+edoff(b){const i=b.dataset.i;setDay(sel,d=>{(d.ed??={})[i]={...d.ed[i],off:1};delete d.done[i]});if(of.id==i)of=NEW();cal()},
+edback(b){const i=b.dataset.i;setDay(sel,d=>{delete d.ed[i].off;if(!Object.keys(d.ed[i]).length)delete d.ed[i];if(!Object.keys(d.ed).length)delete d.ed});cal();back(i)},
 ownrm(b){const i=b.dataset.i,o=S[i];undo=[i,o];if(of.id==i)of=NEW();if(o.r&&Object.keys(o.done||{}).length)put(i,{...copy(o),end:add(sel,-1)});else{put(i,undefined);delete S[i]}},
 tgo(){try{ac??=new(window.AudioContext||window.webkitAudioContext);ac.resume()}catch(e){}T.ask=0;if(T.end){T.left=Math.max(1,(T.end-Date.now())/1e3);T.end=0;awake(false);document.title='Paused'}else{T.end=Date.now()+(T.left||len())*1e3;T.left=0;awake(true)}keepT()},
 trs(){if(!T.brk&&busyT()&&!T.ask){T.ask=1;return}T.seed=1+Math.floor(Math.random()*1e6);Object.assign(T,{end:0,left:0,brk:0,ask:0});document.title=TITLE;awake(false);keepT()},tno(){T.ask=0},tmin(b){const m=goalMin(),n=+b.dataset.n;setMins(Math.max(1,n<0?Math.ceil(m/5)*5-5:Math.floor(m/5)*5+5))},tlv(){T.mins=0;keepT()},
@@ -460,7 +483,7 @@ tick(b){setDay(sel,d=>{b.checked?d.done[b.dataset.i]=true:delete d.done[b.datase
 min(b){setDay(sel,d=>d.min=b.checked)},
 treat(){const t=tier(score(sel));setDay(sel,d=>d.treat=d.treat==t[1]?'':t[1])},
 sv(b){const v=copy(S.dsa||{done:{}});b.checked?v.done[b.dataset.i]=today:delete v.done[b.dataset.i];put('dsa',v,250);cal();
-  const l=DL[today]||[],all=l.length&&l.every(x=>v.done[x.id]);for(const q of plan(today))if(q.a=='dsa'&&q.p>0&&!!day(today).done?.[q.id]!=!!all)setDay(today,d=>{all?d.done[q.id]=true:delete d.done[q.id]})},
+  const l=DL[today]||[],all=l.length&&l.every(x=>v.done[x.id]);for(const q of plan(today))if(q.a=='dsa'&&q.p>0&&q.n2==null&&!!day(today).done?.[q.id]!=!!all)setDay(today,d=>{all?d.done[q.id]=true:delete d.done[q.id]})},
 all(b){const l=IT.filter(x=>x.t==b.dataset.t),v=copy(S.dsa||{done:{}}),f=l.every(x=>v.done[x.id]);for(const x of l)f?delete v.done[x.id]:v.done[x.id]??='x';put('dsa',v,250)},
 week(b){wsel=+b.dataset.w;editG=false;scrollTo({top:0})},editg(){editG=!editG},
 goal(b){rset(r=>{r.done??={};const k=wsel+'-'+b.dataset.g;b.checked?r.done[k]=true:delete r.done[k]})},
@@ -496,8 +519,9 @@ document.addEventListener('submit',e=>{e.preventDefault();
   if(e.target.id=='qf'){const l=lines();if(lock()||!l.length)return;
     const at={};l.forEach((x,i)=>{const d=x.next?add(today,1):sel;at[d]=(at[d]||0)+1;put(nid('own-'),{d,t:x.t,n:x.n,m:x.m,r:x.r,done:{},at:Date.now()+i})});
     quick='';added=Object.entries(at).map(([d,n])=>n+(n>1?' tasks':' task')+' added for '+(d==today?'today':d==add(today,1)?'tomorrow':fmt(d,{weekday:'long'}))).join(', ')+'.';render();added='';$('own_x').focus({preventScroll:true});return}
-  if(e.target.id=='of'){const n=of.n.trim();if(lock()||!n)return;const old=S[of.id],m=Math.min(600,Math.max(0,Math.floor(+of.m)||0));
-    put(of.id&&old?of.id:nid('own-'),old?{...copy(old),n,t:of.t,m,r:of.r,...(of.r&&!old.r?{d:sel}:{})}:{d:sel,n,t:of.t,m,r:of.r,done:{}});of=NEW();render();return}
+  if(e.target.id=='of'){const n=of.n.trim();if(lock()||!n)return;back(of.id);if(!of.id.startsWith('own-')){saveBlock();of=NEW();render();return}
+    const old=S[of.id],m=Math.min(600,Math.max(0,Math.floor(+of.m)||0));
+    put(of.id&&old?of.id:nid('own-'),old?{...copy(old),n,t:of.t,m,r:of.r,...(!old.r&&(of.r||of.d!=of.k)?{d:of.d}:{}),...(!old.r&&of.d!=of.k?{done:{}}:{})}:{d:sel,n,t:of.t,m,r:of.r,done:{}});of=NEW();render();return}
   if(lock()||!form.t.trim())return;put(nid('paper-'),{t:form.t.trim(),u:form.u.trim(),s:form.s,n:'',at:Date.now()});form={t:'',u:'',s:'To read'};render()});
 const cap=e=>{const b=e.target.closest?.('.heat button');if(b&&$('cap'))$('cap').textContent=b.getAttribute('aria-label')};
 document.addEventListener('pointerover',cap);document.addEventListener('focusin',cap);
