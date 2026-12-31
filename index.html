@@ -87,8 +87,8 @@ section+section{margin-top:52px}
 table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px 8px 9px 0;border-top:1px solid var(--line);font-size:15px}th{font-size:14px}
 #ghs{position:fixed;right:12px;bottom:12px;background:#1d1d1d;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px;max-width:calc(100vw - 24px)}#gate{margin-top:28px;max-width:1120px}#gate a{color:#fff}@media(max-width:1200px){#gate{margin-inline:16px}}
 .mine{border-left:3px solid var(--hot);padding-left:10px;margin-left:-13px}button.lk{background:none;color:var(--link);text-decoration:underline;font-weight:400;font-size:14px;padding:0 10px 0 0;min-height:32px}
-.mineform{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:4px 12px;margin-bottom:18px;padding:20px;background:var(--peach);border-radius:12px}.mineform h3,.mineform .wide{grid-column:1/-1}.mineform textarea{min-height:64px;margin-top:6px}#own_s{margin:4px 0 0}#own_s:empty{display:none}#own_ok{align-self:center;color:var(--hot)}.mineform .acts{margin-top:14px}@media(max-width:620px){.mineform{grid-template-columns:1fr 1fr}.mineform:not(.blk) label:nth-of-type(4){grid-column:1/-1}}
-.mineform.inrow{margin:8px 0;scroll-margin:20px}.row .warn{color:#ffb4a2}.row.rest{align-items:center}.row.rest button.lk{min-height:28px;padding:0}.cut{border-top:1px solid var(--line);padding-top:14px;color:var(--soft);font-size:15px}.mini{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:16px;align-items:center;margin-top:8px}.mini .count{margin:0}svg{display:block;width:100%;height:auto}
+.mineform{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:4px 12px;margin-bottom:18px;padding:20px;background:var(--peach);border-radius:12px}.mineform h3,.mineform .wide{grid-column:1/-1}.mineform textarea{min-height:64px;margin-top:6px}#own_s{margin:4px 0 0}#own_s:empty{display:none}#own_ok{align-self:center;color:var(--hot)}.mineform .acts{margin-top:14px}@media(max-width:620px){.mineform{grid-template-columns:minmax(0,1fr)}}
+.mineform.inrow{margin:8px 0;scroll-margin:20px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 20px}.inrow .f{align-content:start}.f>b{font-weight:700}@media(max-width:620px){.mineform.inrow{grid-template-columns:minmax(0,1fr)}}.tp{display:flex;gap:6px}.tp select{flex:1;min-width:0;width:auto;padding-inline:8px 2px}.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{min-height:36px;padding:0 10px;font-size:14px}.chips button[aria-pressed=true]{background:var(--btn);color:#111}.when{font-weight:700;color:var(--hot);margin-top:12px}.row.rt{grid-template-columns:76px minmax(0,1fr) auto}.row .warn{color:#ffb4a2}.row.rest{align-items:center}.row.rest button.lk{min-height:28px;padding:0}.cut{border-top:1px solid var(--line);padding-top:14px;color:var(--soft);font-size:15px}.mini{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:16px;align-items:center;margin-top:8px}.mini .count{margin:0}svg{display:block;width:100%;height:auto}
 .fc{align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.big{font-size:clamp(84px,15vw,168px);font-weight:800;line-height:1;letter-spacing:-.05em;margin-top:10px}.step{display:flex;gap:6px}.step button{padding:0;flex:0 0 44px}.step input{min-width:0;flex:1;max-width:96px;text-align:center;padding-inline:4px;appearance:textfield;-moz-appearance:textfield}.step input::-webkit-inner-spin-button{display:none}.fs .step{margin-top:6px}.mini .step{margin-top:8px}.fs{display:grid;grid-template-columns:minmax(0,1fr) 184px;gap:12px;max-width:480px}
 .grow svg{max-height:70vh}.grow p{text-align:center;max-width:none;font-weight:700}.garden{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:18px;align-items:end}figure{margin:0;text-align:center}figure div{margin:auto}figcaption{font-size:14px;line-height:1.35}
 @media(max-width:620px){.fc{grid-template-columns:minmax(0,1fr)}.fs{grid-template-columns:minmax(0,1fr)}.fc .grow{order:-1;max-width:300px;margin:auto;width:100%}}
@@ -98,11 +98,8 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px 8px 
 .paper h3{overflow-wrap:anywhere}
 .form{display:grid;grid-template-columns:2fr 2fr 1fr auto;gap:12px;align-items:end;margin-bottom:22px}.form .f{margin:0}
 .shop{display:grid;grid-template-columns:minmax(0,1fr) 90px 110px;gap:10px;padding-block:8px;align-items:center}
-.ed label span{display:none}.ed{display:grid;grid-template-columns:142px minmax(0,2fr) 92px 98px 206px 70px 44px;gap:8px;padding-block:8px;border-top:1px solid var(--line)}
-.ed button{padding:0}.edh{font-size:14px;font-weight:700;border:0}
 ul{margin:8px 0 0;padding-left:20px}
-@media(max-width:860px){.two,.phase{grid-template-columns:minmax(0,1fr)}.form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.edh{display:none}.ed{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px;align-items:end}.ed label span{display:block;font-size:14px}.ed>:nth-child(2){grid-area:1/1/auto/3}.ed>:nth-child(7){grid-area:1/3}.ed>:nth-child(3),.ed>:nth-child(5){grid-column:2/4}}
+@media(max-width:860px){.two,.phase{grid-template-columns:minmax(0,1fr)}.form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:620px){.hero{grid-template-columns:minmax(0,1fr)}.goal{grid-template-columns:32px minmax(0,1fr)}.goal>:nth-child(3){grid-column:2}.dd{grid-template-columns:minmax(0,1fr)}
 .row{grid-template-columns:64px 30px minmax(0,1fr);gap:4px 10px}.row>time{font-size:15px}.row .pt{grid-column:3;padding:0}.row.rest{grid-template-columns:64px 30px minmax(0,1fr) auto}
 .bar{grid-template-columns:minmax(0,1fr) 72px;gap:4px 12px}.bar .t{grid-column:1/-1;grid-row:2}.bar.sk{grid-template-columns:minmax(0,1fr) 110px}
@@ -309,12 +306,28 @@ const quickBox=k=>`<form id="qf" class="mineform"><h3><label for="own_x">${k==to
   <div class="acts wide"><button id="own_a" ${dis()}>Add</button>${undo?.[0].startsWith('own-')?'<button type="button" class="q" id="undo2" data-a="undo">Undo remove</button>':''}<span id="own_ok" role="status">${esc(added)}</span></div></form>`;
 const dayOpt=(k,v)=>{const l=Array.from({length:28},(_,i)=>add(today,i));if(!l.includes(v))l.push(v);return l.sort().map(x=>`<option value="${x}" ${x==v?'selected':''}>${x==today?'Today, ':x==add(today,1)?'Tomorrow, ':''}${fmt(x,{weekday:'short',day:'numeric',month:'short'})}</option>`).join('')};
 const editing=(k,i)=>of.id==i&&of.k==k&&k>=today;
+/* time as hour, minute, AM/PM and length as hours, minutes. g says whose value it is: 'of' (a day's task) or 'r' (a routine block) */
+let pushOn=true,moved={},rx='';
+const pick=g=>g=='of'?of:draft.plans[dtab].find(b=>b.id==rx),opts=(l,v)=>l.map(x=>`<option value="${x[0]}" ${x[0]==v?'selected':''}>${x[1]}</option>`).join(''),mins5=v=>{const l=Array.from({length:12},(_,i)=>i*5);if(!l.includes(v))l.push(v);return l.sort((a,b)=>a-b)};
+const timePick=(g,any)=>{const t=pick(g).t,h=t?+t.slice(0,2):'',m=t?+t.slice(3):0,o=t?'':'disabled';return`<div class="f" role="group" aria-label="Start time"><b>${any?'Start (optional)':'Start'}</b><div class="tp"><select id="${g}_h" data-g="${g}" data-k="t" aria-label="Hour" ${dis()}>${any?`<option value="">Any time</option>`:''}${opts([12,1,2,3,4,5,6,7,8,9,10,11].map(x=>[x%12,x]),h===''?-1:h%12)}</select><select id="${g}_i" data-g="${g}" data-k="t" aria-label="Minute" ${o||dis()}>${opts(mins5(m).map(x=>[x,String(x).padStart(2,'0')]),m)}</select><select id="${g}_p" data-g="${g}" data-k="t" aria-label="AM or PM" ${o||dis()}>${opts([[0,'AM'],[12,'PM']],h>=12?12:0)}</select></div></div>`};
+const durPick=(g,k,label)=>{const v=+pick(g)[k]||0,h=Math.floor(v/60);return`<div class="f" role="group" aria-label="${label}"><b>${label}</b><div class="tp"><select id="${g}_${k}h" data-g="${g}" data-k="${k}" aria-label="Hours" ${dis()}>${opts(Array.from({length:13},(_,i)=>[i,i+(i==1?' hour':' hours')]),h)}</select><select id="${g}_${k}m" data-g="${g}" data-k="${k}" aria-label="Minutes" ${dis()}>${opts(mins5(v%60).map(x=>[x,x+' min']),v%60)}</select></div><div class="chips">${[30,60,90,120,180].map(x=>`<button type="button" class="q" id="${g}_${k}${x}" data-a="dur" data-g="${g}" data-k="${k}" data-m="${x}" aria-pressed="${x==v}" aria-label="${hrs(x)}" ${dis()}>${x<60?x+' min':x/60+' h'}</button>`).join('')}</div></div>`};
+const until=(t,m)=>t?`${h12(t)} to ${h12(hm(mn0(t)+ +m))}, ${hrs(+m)}`:hrs(+m);
+const pushBox=()=>`<label class="tick wide"><input type="checkbox" id="push" ${pushOn?'checked':''}><span>Move later tasks down so nothing overlaps</span></label>`;
+function setPick(t){const{g,k}=t.dataset,o=pick(g),v=i=>+$(g+'_'+i).value;if(g=='r')touched=true;
+  if(k!='t')o[k]=v(k+'h')*60+v(k+'m');
+  else if($(g+'_h').value==='')o.t='';else{const h=v('h'),p=o.t?v('p'):h&&h>=8?0:12;o.t=hm((h+p)*60+v('i'))}
+  fixGrow(g,k)}
+const fixGrow=(g,k)=>{if(g!='r')return;const o=pick(g);if(k=='s')o.m=Math.max(+o.m,o.s);if(k=='m')o.s=Math.min(o.s??o.m,o.m)};
+/* new start times for the tasks after task i, each pushed only as far as needed */
+function ripple(l,i,len=b=>+b.m){const x=l.find(b=>b.id==i),out={};if(!x)return out;let end=mn0(x.t)+len(x);
+  for(const b of l.filter(b=>b!=x&&b.t>=x.t).sort((a,b)=>a.t<b.t?-1:a.t>b.t?1:0)){if(mn0(b.t)>=end||end>1435)break;out[b.id]=hm(end);end+=len(b)}return out}
 const ownForm=k=>{const own=of.id.startsWith('own-');return`<form id="of" class="mineform inrow ${own?'':'blk'}"><h3>${own?'Edit my task':'Edit for this day'}</h3>
   <label class="f wide">What will you do?<input id="own_n" data-w="n" required maxlength="200" value="${esc(of.n)}" ${dis()}></label>
   ${own||of.life?'':`<label class="f wide">Details<textarea id="own_e" data-w="e" rows="2" maxlength="500" ${dis()}>${esc(of.e)}</textarea></label>`}
-  <label class="f">${own?'Time (optional)':'Start time'}<select id="own_t" data-w="t" ${dis()}>${own?'<option value="">Any time</option>':''}${times(of.t)}</select></label><label class="f">Minutes<input type="number" min="0" max="600" id="own_m" data-w="m" value="${esc(of.m)}" ${dis()}></label>
+  ${timePick('of',own)}${durPick('of','m','How long')}
+  <p class="wide when" role="status">${until(of.t,of.m)}</p>${own?'':pushBox()}
   ${own?`<label class="f">Repeat<select id="own_r" data-w="r" ${dis()}>${[['','Only one day'],['day','Every day'],['week','Every week']].map(x=>`<option value="${x[0]}" ${x[0]==of.r?'selected':''}>${x[1]}</option>`).join('')}</select></label>${S[of.id]?.r?'':`<label class="f">Day<select id="own_d" data-w="d" ${dis()}>${dayOpt(k,of.d)}</select></label>`}`:''}
-  <div class="acts wide"><button id="own_b" ${dis()}>Save changes</button><button type="button" class="q" data-a="ownx">Cancel</button>${own?'':`${day(k).ed?.[of.id]?'<button type="button" class="q" id="own_z" data-a="edz">Undo my changes</button>':''}<button type="button" class="q" id="own_c" data-a="edoff" data-i="${esc(of.id)}">Remove from this day</button>`}</div></form>`};
+  <div class="acts wide"><button id="own_b" ${dis()}>Save changes</button><button type="button" class="q" data-a="ownx">Cancel</button>${own?'':`${byHand(day(k).ed?.[of.id])?'<button type="button" class="q" id="own_z" data-a="edz">Undo my changes</button>':''}<button type="button" class="q" id="own_c" data-a="edoff" data-i="${esc(of.id)}">Remove from this day</button>`}</div></form>`};
 const edBtns=(k,b)=>k>=today?`<button class="lk" id="e-${esc(b.id)}" data-a="edb" data-i="${esc(b.id)}" aria-label="Edit ${esc(task(k,b).t)}" ${dis()}>Edit</button>`:'';
 const timerBtns=()=>T.ask?`<p style="margin:10px 0"><b>Stop now? This tree will not be saved.</b></p><div class="acts"><button class="hot" id="tno" data-a="tno">Keep growing</button><button class="q" id="trs" data-a="trs">Stop</button></div>`:`<div class="acts" style="margin:12px 0"><button class="hot" id="tgo" data-a="tgo">${T.end?'Pause':T.left?'Continue':T.brk?'Start break':'Start focus'}</button>${T.brk?'<button class="q" id="trs" data-a="trs">Skip break</button>':busyT()?'<button class="q" id="trs" data-a="trs">Stop</button>':''}</div>`;
 const minBox=()=>{const o=T.brk?'disabled':'';return`<div class="step"><button class="q" id="tm-" data-a="tmin" data-n="-5" aria-label="5 minutes less" ${o}>−5</button><input type="number" inputmode="numeric" min="1" max="240" id="tm" aria-label="Focus minutes" value="${goalMin()}" ${o}><button class="q" id="tm+" data-a="tmin" data-n="5" aria-label="5 minutes more" ${o}>+5</button></div>`};
@@ -350,8 +363,9 @@ today(){
   <p class="soft" style="margin-bottom:12px"><b>${hrs(mins)}</b> of study at focus level ${lv+1} of 5.${yd?' Your note from last night: start with '+esc(yd)+'.':''}${k>=today?' Tap Edit on any task to change it for this day only.':''}</p>
   ${k>=today?quickBox(k):''}
   ${cl.length?`<div class="panel" style="margin-bottom:18px"><h3>Carried over: ${k==today?BL.length:0} left</h3><p class="sm">Each one you finish adds 3 points. Do up to three, then start today's list.</p>${cl.slice(0,cg.length+3).map(cr).join('')}${cl.length>cg.length+3?`<details id="more"><summary>${cl.length-cg.length-3} more waiting</summary>${cl.slice(cg.length+3).map(cr).join('')}</details>`:''}</div>`:''}
-  ${[...plan(k).map(b=>[b.t,editing(k,b.id)?ownForm(k):b.p>0?`<div class="row ${d.done?.[b.id]?'done':''}" data-t="${esc(b.t)}" data-m="${+b.m}"><time>${h12(b.t)}</time><input type="checkbox" id="b-${esc(b.id)}" data-a="tick" data-i="${esc(b.id)}" ${d.done?.[b.id]?'checked':''} ${no}><div>${(x=>`<label for="b-${esc(b.id)}"><b>${esc(x.t)}</b></label>${x.d?`<p class="do">${esc(x.d)}</p>`:''}${b.a=='dsa'&&b.n2==null?(DL[k]?.length?DL[k].map(y=>prob(y,k==today&&!lock()?'':'disabled')).join(''):k>=today&&redo(k).length?redo(k).map(y=>`<p class="sm">${esc(y.n)}: ${links(y)}</p>`).join(''):''):''}${b.a!='life'?`<p>${b.a=='dsa'?'DSA':src(x.r)||esc(b.n)}${x.r?' · '+AREA[b.a]:''}${b.m>=FOC[lv][0]?' · '+Math.max(1,Math.round(b.m/(FOC[lv][0]+FOC[lv][1])))+' × '+FOC[lv][0]+' min focus':''}${b.ed?' · edited':''}</p>`:''}${clash(k,b)}${k>=today?`<p>${edBtns(k,b)} <button class="lk" data-a="edoff" data-i="${esc(b.id)}" aria-label="Remove ${esc(x.t)}" ${dis()}>Remove</button></p>`:''}`)(task(k,b))}</div><span class="pt">${b.m?hrs(+b.m)+' · ':''}${+b.p} pts</span></div>`
-  :`<div class="row rest" data-t="${esc(b.t)}" data-m="${+b.m}"><time>${h12(b.t)}</time><span></span><div>${esc(task(k,b).t)}${clash(k,b)}</div>${edBtns(k,b)}</div>`]),...ownOn(k).map(o=>[o.t||'99',ownRow(o,k,no)])].sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0).map(x=>x[1]).join('')}
+  ${[...plan(k).map(b=>[b.t,editing(k,b.id)?ownForm(k):b.p>0?`<div class="row ${d.done?.[b.id]?'done':''}" data-t="${esc(b.t)}" data-m="${+b.m}"><time>${h12(b.t)}</time><input type="checkbox" id="b-${esc(b.id)}" data-a="tick" data-i="${esc(b.id)}" ${d.done?.[b.id]?'checked':''} ${no}><div>${(x=>`<label for="b-${esc(b.id)}"><b>${esc(x.t)}</b></label>${x.d?`<p class="do">${esc(x.d)}</p>`:''}${b.a=='dsa'&&b.n2==null?(DL[k]?.length?DL[k].map(y=>prob(y,k==today&&!lock()?'':'disabled')).join(''):k>=today&&redo(k).length?redo(k).map(y=>`<p class="sm">${esc(y.n)}: ${links(y)}</p>`).join(''):''):''}${b.a!='life'?`<p>${b.a=='dsa'?'DSA':src(x.r)||esc(b.n)}${x.r?' · '+AREA[b.a]:''}${b.m>=FOC[lv][0]?' · '+Math.max(1,Math.round(b.m/(FOC[lv][0]+FOC[lv][1])))+' × '+FOC[lv][0]+' min focus':''}${b.ed?byHand(d.ed[b.id])?' · edited':' · moved':''}</p>`:''}${clash(k,b)}${moved.i==b.id?`<p role="status">${esc(moved.t)}</p>`:''}${k>=today?`<p>${edBtns(k,b)} <button class="lk" data-a="edoff" data-i="${esc(b.id)}" aria-label="Remove ${esc(x.t)}" ${dis()}>Remove</button></p>`:''}`)(task(k,b))}</div><span class="pt">${b.m?hrs(+b.m)+' · ':''}${+b.p} pts</span></div>`
+  :`<div class="row rest" data-t="${esc(b.t)}" data-m="${+b.m}"><time>${h12(b.t)}</time><span></span><div>${esc(task(k,b).t)}${clash(k,b)}${moved.i==b.id?`<p role="status">${esc(moved.t)}</p>`:''}</div>${edBtns(k,b)}</div>`]),...ownOn(k).map(o=>[o.t||'99',ownRow(o,k,no)])].sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0).map(x=>x[1]).join('')}
+  ${k>=today&&d.ed?`<div class="acts" style="padding:14px 0;border-top:1px solid var(--line)"><button class="q" id="edall" data-a="edall" ${dis()}>Undo all changes for this day</button></div>`:''}
   ${k>=today&&cut(k).length?`<div class="cut"><b>Removed from this day</b>${cut(k).map(b=>`<p>${esc(task0(k,b).t)} <button class="lk" data-a="edback" data-i="${esc(b.id)}" aria-label="Put back ${esc(task0(k,b).t)}" ${dis()}>Put back</button></p>`).join('')}</div>`:''}
 </section>
   <div class="stack2"><div class="panel"><h2>${t?t[1]+' reward unlocked':'Tonight\'s reward'}</h2>
@@ -421,8 +435,14 @@ routine(){
   <label class="f">Study time and focus<select id="lvl" data-o="lvl"><option value="">Grow with the weeks (recommended)</option>${FOC.map((x,i)=>`<option value="${i}" ${String(draft.lvl)===String(i)?'selected':''}>Hold at level ${i+1}: ${x[0]} min focus</option>`).join('')}</select></label></div></section>
   <section><h2 style="margin-bottom:8px">How your study day grows</h2>${LV.map((x,i)=>`<div class="bar"><span>Weeks ${x[0]} to ${x[1]}, ${FOC[i][0]} min focus</span><div class="t"><i style="width:${foc(i)/Math.max(.1,foc(4))*100}%"></i></div><span class="n">${foc(i)} h</span></div>`).join('')}</section>
   <section><div class="head"><div class="acts">${[['wk','Five study days'],['sat','Build day'],['sun','Rest day']].map(x=>`<button id="dt-${x[0]}" data-a="dtab" data-k="${x[0]}" class="${dtab==x[0]?'':'q'}" aria-pressed="${dtab==x[0]}">${x[1]}</button>`).join('')}</div><p><b>${foc(0)} hours</b> growing to <b>${foc(4)}</b></p></div>
-  <div class="ed edh"><span>Start</span><span>What</span><span>Min, week 1</span><span>Min, week 21</span><span>Area</span><span>Points</span><span></span></div>
-  ${r.map((b,i)=>`<div class="ed"><label><span>Start</span><select id="r${i}t" data-r="${i}" data-q="t" aria-label="Start time">${times(b.t)}</select></label><label><span>What</span><input id="r${i}n" data-r="${i}" data-q="n" value="${esc(b.n)}" aria-label="What"></label><label><span>Minutes, week 1</span><input type="number" min="0" id="r${i}s" data-r="${i}" data-q="s" value="${+(b.s??b.m)}" aria-label="Minutes in week 1"></label><label><span>Minutes, week 21</span><input type="number" min="0" id="r${i}m" data-r="${i}" data-q="m" value="${+b.m}" aria-label="Minutes from week 21"></label><label><span>Area</span><select id="r${i}a" data-r="${i}" data-q="a" aria-label="Area">${Object.entries(AREA).map(([k,n])=>`<option value="${k}" ${k==b.a?'selected':''}>${n}</option>`).join('')}</select></label><label><span>Points</span><input type="number" min="0" id="r${i}p" data-r="${i}" data-q="p" value="${+b.p}" aria-label="Points"></label><button class="q" data-a="rmb" data-i="${i}" aria-label="Remove ${esc(b.n)}">×</button></div>`).join('')}
+  ${r.map((b,i)=>b.id==rx?`<div class="mineform inrow blk"><h3>Edit for every ${{wk:'study day',sat:'build day',sun:'rest day'}[dtab]}</h3>
+  <label class="f wide">What<input id="r${i}n" data-r="${i}" data-q="n" value="${esc(b.n)}"></label>
+  ${timePick('r')}${durPick('r','s','How long now')}
+  ${durPick('r','m','How long from week 21')}<p class="soft sm" style="align-self:center">The time grows slowly from the first length to the second. Make them equal to keep it fixed.</p>
+  <label class="f">Area<select id="r${i}a" data-r="${i}" data-q="a">${opts(Object.entries(AREA),b.a)}</select></label><label class="f">Points<input type="number" min="0" id="r${i}p" data-r="${i}" data-q="p" value="${+b.p}"></label>
+  <p class="wide when" role="status">${until(b.t,b.s??b.m)}</p>${pushBox()}
+  <div class="acts wide"><button id="rok" data-a="rok">Done</button><button class="q" data-a="rmb" data-i="${i}">Remove</button></div></div>`
+  :`<div class="row rt"><time>${h12(b.t)}</time><div><b>${esc(b.n)}</b><p>${b.m?(b.s??b.m)!=b.m?hrs(b.s)+' now, '+hrs(+b.m)+' from week 21':hrs(+b.m):'No length'}${b.a!='life'?' · '+AREA[b.a]:''}${+b.p?' · '+b.p+' pts':''}</p>${(c=>c?`<p class="warn">Starts before "${esc(c.n)}" ends in week 21</p>`:'')(r.find(o=>o!=b&&o.t<=b.t&&(o.t<b.t||o.id<b.id)&&mn0(o.t)+ +o.m>mn0(b.t)))}</div><button class="lk" id="re-${esc(b.id)}" data-a="redit" data-i="${esc(b.id)}" aria-label="Edit ${esc(b.n)}">Edit</button></div>`).join('')}
   <p class="soft sm" style="margin:10px 0">Blocks with 0 points are shown in the day but not scored. Saving changes today and later; earlier days keep their own plan.</p>
   <div class="acts"><button class="hot" id="saver" data-a="saver" ${dis()}>Save routine</button><button class="q" id="addb" data-a="addb">Add a block</button><button class="q" id="cancelr" data-a="cancelr">Discard changes</button></div></section>`]}
 };
@@ -447,7 +467,6 @@ const treeSvg=(p,seed,id='')=>`<svg ${id?`id="${id}"`:''} viewBox="-12 8 324 280
 const zone=()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone.split('/').pop().replace(/_/g,' ')}catch(e){return''}};
 /* Times are stored as 24-hour "HH:MM" and shown as 12-hour */
 function h12(t){const x=/^(\d\d):(\d\d)$/.exec(t||'');return x?(x[1]%12||12)+':'+x[2]+(x[1]<12?' AM':' PM'):''}
-function times(v){const l=Array.from({length:288},(_,i)=>String(Math.floor(i/12)).padStart(2,'0')+':'+String(i%12*5).padStart(2,'0'));if(h12(v)&&!l.includes(v))l.push(v);return l.sort().map(t=>`<option value="${t}" ${t==v?'selected':''}>${h12(t)}</option>`).join('')}
 const nowTxt=()=>'Now '+new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',hour12:true})+(zone()?', '+zone()+' time':'');
 let wake=null;const awake=async on=>{try{if(on)wake=await navigator.wakeLock?.request('screen');else{await wake?.release();wake=null}}catch(e){}};
 const beep=()=>{try{[523,659,784].forEach((h,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.28;g.gain.setValueAtTime(.18,t);g.gain.exponentialRampToValueAtTime(.001,t+.6);o.frequency.value=h;o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.6)})}catch(e){}};
@@ -459,21 +478,35 @@ const tickT=()=>{
   if(!T.end)return;const c=clock();if($('clock'))$('clock').textContent=c;document.title=c+(T.brk?' break':' focus');
   const t=$('tree');if(t&&!T.brk){const g=Math.round(grown()*400)/400;if(t.dataset.g!=g){t.dataset.g=g;t.innerHTML=growTree(g,T.seed);t.setAttribute('aria-label','Tree, '+Math.round(g*100)+'% grown');if($('pct'))$('pct').textContent=Math.round(g*100)+'% grown'}}};
 const TITLE=document.title;setInterval(tickT,500);addEventListener('visibilitychange',()=>{if(!document.hidden){tickT();if(T.end&&!T.brk)awake(true)}});
-const replan=()=>{of=NEW();cal();for(const id of Object.keys(S))if(id.startsWith('day-')&&id.slice(4)>=today){const k=id.slice(4);setDay(k,d=>d.plan=copy(planFor(k)))}};
+const replan=()=>{of=NEW();cal();for(const id of Object.keys(S))if(id.startsWith('day-')&&id.slice(4)>=today){const k=id.slice(4);setDay(k,d=>d.plan=copy(planFor(k)));if(day(k).ed)reflow(k)}};
 const toForm=()=>setTimeout(()=>{$('of')?.scrollIntoView({block:'nearest'});$('own_n')?.focus({preventScroll:true})},0),back=i=>setTimeout(()=>$('e-'+i)?.focus({preventScroll:true}),0);
-function saveBlock(){const i=of.id,b=plan0(sel).find(q=>q.id==i),o=task(sel,plan(sel).find(q=>q.id==i)||b),y=task0(sel,b),n=of.n.trim(),e=of.e.trim(),m=Math.min(600,Math.max(0,Math.floor(+of.m)||0)),old=day(sel).ed?.[i]||{},x={};
+/* close the open routine block: move the later ones if asked, then sort */
+function rok(){const l=draft?.plans[dtab];if(!l||!rx)return;const len=b=>Math.max(+b.m,+(b.s??0));if(pushOn&&touched){const c=ripple(l,rx,len);for(const b of l)if(c[b.id])b.t=c[b.id]}l.sort((a,b)=>a.t<b.t?-1:a.t>b.t?1:0);rx=''}
+function saveBlock(){const i=of.id,b=plan0(sel).find(q=>q.id==i),o=task(sel,plan(sel).find(q=>q.id==i)||b),y=task0(sel,b),n=of.n.trim(),e=of.e.trim(),m=Math.min(775,Math.max(0,Math.floor(+of.m)||0)),old=day(sel).ed?.[i]||{},x={};
   if(of.t!=b.t)x.t=of.t;if(m!=b.m)x.m=m;
   if(n!=y.t&&(n!=of.was.n||old.n!=null))x.n=n;/* an untouched title stays live, so the DSA count keeps updating */
   if(!of.life&&(x.n!=null?e||y.d:e!=(y.d||'')))x.d=e;
-  setDay(sel,d=>{d.ed??={};if(Object.keys(x).length)d.ed[i]=x;else delete d.ed[i];if(!Object.keys(d.ed).length)delete d.ed});cal()}
+  if(old.a&&x.t&&of.t==old.t){x.a=1;if(old.o)x.o=old.o}/* its time came from an earlier push, not from the person */
+  if(!pushOn&&Object.keys(x).length)x.np=1;
+  const was=Object.fromEntries(plan(sel).map(q=>[q.id,q.t]));setDay(sel,d=>{d.ed??={};if(Object.keys(x).length)d.ed[i]=x;else delete d.ed[i]});reflow(sel);
+  const mv=plan(sel).filter(q=>q.id!=i&&was[q.id]&&was[q.id]!=q.t);moved=mv.length?{i,t:'Also moved: '+mv.map(q=>task(sel,q).t+' to '+h12(q.t)).join(', ')}:{}}
+const byHand=e=>e&&(e.off||e.o||e.m!=null||e.n!=null||e.d!=null||e.t!=null&&!e.a);
+/* rebuild the pushed times of a day from its routine times and the person's own edits.
+   e.a = pushed automatically, e.o = the time the person had chosen before the push, e.np = do not push others */
+function reflow(k){const dn=day(k).done||{};
+  setDay(k,d=>{for(const q in d.ed||{}){const e=d.ed[q];if(e.a&&!dn[q]){if(e.o)e.t=e.o;else delete e.t;delete e.a;delete e.o}}});
+  const src=plan(k).filter(b=>{const e=day(k).ed?.[b.id];return e&&!e.np&&!e.a&&(e.t!=null||e.m!=null)}).map(b=>b.id);
+  for(const i of src){const c=ripple(plan(k).filter(q=>q.id==i||!dn[q.id]),i);if(Object.keys(c).length)setDay(k,d=>{for(const q in c){const e=d.ed[q]??={};if(e.t!=null&&!e.a)e.o=e.t;e.t=c[q];e.a=1}})}
+  setDay(k,d=>{for(const q in d.ed||{})if(!Object.keys(d.ed[q]).some(y=>y!='np'))delete d.ed[q];if(d.ed&&!Object.keys(d.ed).length)delete d.ed});cal()}
 const A={
 plant(){sel=add(today,1);setTimeout(()=>{$('qf')?.scrollIntoView({block:'center'});$('own_x')?.focus({preventScroll:true})},0)},
 own(b){const o=copy(S[b.dataset.i]);o.done??={};b.checked?o.done[sel]=true:delete o.done[sel];put(b.dataset.i,o);if(!S['day-'+sel])setDay(sel,()=>{})},
 owned(b){const o=S[b.dataset.i];of={id:b.dataset.i,k:sel,d:o.r?o.d:sel,n:o.n,t:o.t,m:String(o.m),r:o.r};toForm()},ownx(){back(of.id);of=NEW()},
 edb(b){const i=b.dataset.i,x=plan(sel).find(q=>q.id==i),y=task(sel,x);of={id:i,k:sel,life:x.a=='life',n:y.t,e:y.d||'',t:x.t,m:String(x.m),r:''};of.was={n:of.n,e:of.e};toForm()},
-edz(){const i=of.id;setDay(sel,d=>{delete d.ed[i];if(!Object.keys(d.ed).length)delete d.ed});of=NEW();cal();back(i)},
-edoff(b){const i=b.dataset.i;setDay(sel,d=>{(d.ed??={})[i]={...d.ed[i],off:1};delete d.done[i]});if(of.id==i)of=NEW();cal()},
-edback(b){const i=b.dataset.i;setDay(sel,d=>{delete d.ed[i].off;if(!Object.keys(d.ed[i]).length)delete d.ed[i];if(!Object.keys(d.ed).length)delete d.ed});cal();back(i)},
+edall(){setDay(sel,d=>{delete d.ed});of=NEW();cal()},dur(b){pick(b.dataset.g)[b.dataset.k]=+b.dataset.m;if(b.dataset.g=='r')touched=true;fixGrow(b.dataset.g,b.dataset.k)},
+edz(){const i=of.id;setDay(sel,d=>{delete d.ed[i]});of=NEW();reflow(sel);back(i)},
+edoff(b){const i=b.dataset.i;setDay(sel,d=>{(d.ed??={})[i]={...d.ed[i],off:1};delete d.done[i]});if(of.id==i)of=NEW();reflow(sel)},
+edback(b){const i=b.dataset.i;setDay(sel,d=>{delete d.ed[i].off});reflow(sel);back(i)},
 ownrm(b){const i=b.dataset.i,o=S[i];undo=[i,o];if(of.id==i)of=NEW();if(o.r&&Object.keys(o.done||{}).length)put(i,{...copy(o),end:add(sel,-1)});else{put(i,undefined);delete S[i]}},
 tgo(){try{ac??=new(window.AudioContext||window.webkitAudioContext);ac.resume()}catch(e){}T.ask=0;if(T.end){T.left=Math.max(1,(T.end-Date.now())/1e3);T.end=0;awake(false);document.title='Paused'}else{T.end=Date.now()+(T.left||len())*1e3;T.left=0;awake(true)}keepT()},
 trs(){if(!T.brk&&busyT()&&!T.ask){T.ask=1;return}T.seed=1+Math.floor(Math.random()*1e6);Object.assign(T,{end:0,left:0,brk:0,ask:0});document.title=TITLE;awake(false);keepT()},tno(){T.ask=0},tmin(b){const m=goalMin(),n=+b.dataset.n;setMins(Math.max(1,n<0?Math.ceil(m/5)*5-5:Math.floor(m/5)*5+5))},tlv(){T.mins=0;keepT()},
@@ -491,14 +524,16 @@ rmp(b){const i=b.dataset.i;undo=[i,S[i]];put(i,undefined);delete S[i]},undo(){pu
 claim(b){const x=(cfg().shop||DEF.shop)[b.dataset.i];if(stars()>=x.c)put(nid('claim-'),{n:x.n,c:+x.c,at:Date.now()})},
 unclaim(b){const i=b.dataset.i;put(i,undefined);delete S[i]},
 addr(){cset(c=>{c.shop??=copy(DEF.shop);c.shop.push({n:'New reward',c:25})})},
-preset(b){touched=true;draft={...draft,mode:b.dataset.k,plans:copy({wk:PRE[b.dataset.k].wk,sat:SAT,sun:SUN})}},
-dtab(b){dtab=b.dataset.k},rmb(b){touched=true;draft.plans[dtab].splice(b.dataset.i,1)},
-addb(){touched=true;draft.plans[dtab].push(B(nid('x'),'18:00',30,'New block','life',5))},cancelr(){draft=null;touched=false},
-saver(){for(const k in draft.plans)draft.plans[k].sort((a,b)=>a.t<b.t?-1:a.t>b.t?1:0);const v=copy(draft);cset(c=>Object.assign(c,v));replan();
+preset(b){rx='';touched=true;draft={...draft,mode:b.dataset.k,plans:copy({wk:PRE[b.dataset.k].wk,sat:SAT,sun:SUN})}},
+dtab(b){rok();dtab=b.dataset.k},redit(b){rok();rx=b.dataset.i},rok(){const i=rx;rok();setTimeout(()=>$('re-'+i)?.focus({preventScroll:true}),0)},rmb(b){rx='';touched=true;draft.plans[dtab].splice(b.dataset.i,1)},
+addb(){touched=true;draft.plans[dtab].push(B(rx=nid('x'),'18:00',30,'New block','life',5))},cancelr(){rx='';draft=null;touched=false},
+saver(){rok();for(const k in draft.plans)draft.plans[k].sort((a,b)=>a.t<b.t?-1:a.t>b.t?1:0);const v=copy(draft);cset(c=>Object.assign(c,v));replan();
 draft=null;touched=false;sel=today;location.hash='today'}};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled||b.tagName=='SELECT')return;A[b.dataset.a](b);render()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled||b.tagName=='SELECT')return;moved={};A[b.dataset.a](b);render()});
 document.addEventListener('change',e=>{const t=e.target,x=t.dataset;
   if(t.id=='tm'){setMins(+t.value);t.value=goalMin()}/* no redraw here: it would swallow a tap on Start */
+  else if(x.g&&x.k){setPick(t);render()}
+  else if(t.id=='push')pushOn=t.checked;
   else if(x.tm){T[x.tm]=t.value;keepT();t.blur();render()}
   else if(x.o){draft[x.o]=t.value;touched=true;render()}
   else if(x.s){put(x.s,{...S[x.s],s:t.value});render()}
@@ -520,7 +555,7 @@ document.addEventListener('submit',e=>{e.preventDefault();
     const at={};l.forEach((x,i)=>{const d=x.next?add(today,1):sel;at[d]=(at[d]||0)+1;put(nid('own-'),{d,t:x.t,n:x.n,m:x.m,r:x.r,done:{},at:Date.now()+i})});
     quick='';added=Object.entries(at).map(([d,n])=>n+(n>1?' tasks':' task')+' added for '+(d==today?'today':d==add(today,1)?'tomorrow':fmt(d,{weekday:'long'}))).join(', ')+'.';render();added='';$('own_x').focus({preventScroll:true});return}
   if(e.target.id=='of'){const n=of.n.trim();if(lock()||!n)return;back(of.id);if(!of.id.startsWith('own-')){saveBlock();of=NEW();render();return}
-    const old=S[of.id],m=Math.min(600,Math.max(0,Math.floor(+of.m)||0));
+    const old=S[of.id],m=Math.min(775,Math.max(0,Math.floor(+of.m)||0));
     put(of.id&&old?of.id:nid('own-'),old?{...copy(old),n,t:of.t,m,r:of.r,...(!old.r&&(of.r||of.d!=of.k)?{d:of.d}:{}),...(!old.r&&of.d!=of.k?{done:{}}:{})}:{d:sel,n,t:of.t,m,r:of.r,done:{}});of=NEW();render();return}
   if(lock()||!form.t.trim())return;put(nid('paper-'),{t:form.t.trim(),u:form.u.trim(),s:form.s,n:'',at:Date.now()});form={t:'',u:'',s:'To read'};render()});
 const cap=e=>{const b=e.target.closest?.('.heat button');if(b&&$('cap'))$('cap').textContent=b.getAttribute('aria-label')};
